@@ -312,6 +312,12 @@ abstract class L10n {
   /// **'days'**
   String get habitEdit_targetDays;
 
+  /// No description provided for @habitEdit_targetDays_lifetime.
+  ///
+  /// In en, this message translates to:
+  /// **'Lifetime'**
+  String get habitEdit_targetDays_lifetime;
+
   /// No description provided for @habitEdit_reminder_hintText.
   ///
   /// In en, this message translates to:

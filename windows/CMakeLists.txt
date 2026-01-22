@@ -141,4 +141,4 @@ install(FILES "${AOT_LIBRARY}" DESTINATION "${INSTALL_BUNDLE_DATA_DIR}"
 
 # Add dlls depends on sqflite
 # https://github.com/tekartik/sqflite/issues/945#issuecomment-1515310817
-install(FILES "external/sqlite3.dll" DESTINATION "${CMAKE_INSTALL_PREFIX}" COMPONENT Runtime)
+install(FILES "external/sqlite3.x64.windows.dll" DESTINATION "${CMAKE_INSTALL_PREFIX}" COMPONENT Runtime)

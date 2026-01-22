@@ -143,6 +143,9 @@ class L10nUk extends L10n {
   String get habitEdit_targetDays => 'днів';
 
   @override
+  String get habitEdit_targetDays_lifetime => 'Lifetime';
+
+  @override
   String get habitEdit_reminder_hintText => 'Нагадування';
 
   @override

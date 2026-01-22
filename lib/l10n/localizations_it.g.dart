@@ -143,6 +143,9 @@ class L10nIt extends L10n {
   String get habitEdit_targetDays => 'giorni';
 
   @override
+  String get habitEdit_targetDays_lifetime => 'Lifetime';
+
+  @override
   String get habitEdit_reminder_hintText => 'Promemoria';
 
   @override

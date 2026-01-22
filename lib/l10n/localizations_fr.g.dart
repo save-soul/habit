@@ -144,6 +144,9 @@ class L10nFr extends L10n {
   String get habitEdit_targetDays => 'jours';
 
   @override
+  String get habitEdit_targetDays_lifetime => 'Lifetime';
+
+  @override
   String get habitEdit_reminder_hintText => 'Rappel';
 
   @override

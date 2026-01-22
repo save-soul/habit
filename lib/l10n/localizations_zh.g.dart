@@ -83,13 +83,13 @@ class L10nZh extends L10n {
   String get habitEdit_habitFreq_daily => '每日';
 
   @override
-  String get habitEdit_habitFreq_perweek_text => '每周完成%%time%%次';
+  String get habitEdit_habitFreq_perweek_text => '每周%%time%%次';
 
   @override
-  String get habitEdit_habitFreq_permonth_text => '每月完成%%time%%次';
+  String get habitEdit_habitFreq_permonth_text => '每月%%time%%次';
 
   @override
-  String get habitEdit_habitFreq_predayfreq_text => '每%%day%%天内完成%%time%%次';
+  String get habitEdit_habitFreq_predayfreq_text => '每%%day%%日%%time%%次';
 
   @override
   String get habitEdit_habitFreq_show_daily => '每日';
@@ -137,6 +137,9 @@ class L10nZh extends L10n {
 
   @override
   String get habitEdit_targetDays => '日';
+
+  @override
+  String get habitEdit_targetDays_lifetime => '有生之年';
 
   @override
   String get habitEdit_reminder_hintText => '提醒';

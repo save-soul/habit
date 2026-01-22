@@ -49,12 +49,14 @@ enum _HabitTargetDaysType {
   days66(_days66),
   days120(_days120),
   days180(_days180),
+  daysLifetime(_daysLifetime),
   daysCustom(null);
 
   static const _days21 = 21;
   static const _days66 = defaultHabitTargetDays;
   static const _days120 = 120;
   static const _days180 = 180;
+  static const _daysLifetime = lifetimeHabitTargetDays;
 
   final int? days;
 
@@ -70,6 +72,8 @@ enum _HabitTargetDaysType {
         return days120;
       case _days180:
         return days180;
+      case _daysLifetime:
+        return daysLifetime;
       default:
         return _HabitTargetDaysType.daysCustom;
     }
@@ -197,6 +201,9 @@ class _HabitSpecificTargetDaysTile extends StatelessWidget {
   const _HabitSpecificTargetDaysTile({required this.value});
 
   String _getTargetDayText(int targetDays, L10n? l10n) {
+    if (targetDays == lifetimeHabitTargetDays) {
+      return l10n?.habitEdit_targetDays_lifetime ?? 'Lifetime';
+    }
     return [targetDays, l10n?.habitEdit_targetDays ?? ''].join(" ");
   }
 

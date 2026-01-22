@@ -142,6 +142,9 @@ class L10nHu extends L10n {
   String get habitEdit_targetDays => 'nap';
 
   @override
+  String get habitEdit_targetDays_lifetime => 'Lifetime';
+
+  @override
   String get habitEdit_reminder_hintText => 'Emlékeztető';
 
   @override

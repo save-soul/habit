@@ -128,7 +128,8 @@ const maxHabitDailyGoalUnitLength = 16;
 const defaultHabitTargetDays = 66;
 const defaultHabitCustomTargetDays = 365;
 const minHabitTargetDays = 7;
-const maxHabitTargetDays = 999;
+const maxHabitTargetDays = 99999;
+const lifetimeHabitTargetDays = 99999;
 
 const onSecondMS = 1000;
 const oneDaySeconds = 24 * 3600;

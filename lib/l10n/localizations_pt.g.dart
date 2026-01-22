@@ -143,6 +143,9 @@ class L10nPt extends L10n {
   String get habitEdit_targetDays => 'dias';
 
   @override
+  String get habitEdit_targetDays_lifetime => 'Lifetime';
+
+  @override
   String get habitEdit_reminder_hintText => 'Lembrete';
 
   @override
