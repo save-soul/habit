@@ -1,8 +1,8 @@
 package_rename_config:
   android:
-    package_name: io.github.friesi23.mhabit
+    package_name: dev.likeit.dev.habit
     override_old_package: org.friesi23.app.mhabit
     lang: kotlin
 
   ios:
-    package_name: io.github.friesi23.mhabit
+    package_name: dev.likeit.dev.habit

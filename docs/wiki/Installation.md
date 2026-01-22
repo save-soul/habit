@@ -8,7 +8,7 @@ from the [Release page][github-releases].
 
 ### Google Play
 
-Get [**Table Habit**](https://play.google.com/store/apps/details?id=io.github.friesi23.mhabit&referrer=utm_source%3Dappwiki)
+Get [**Table Habit**](https://play.google.com/store/apps/details?id=dev.likeit.dev.habit&referrer=utm_source%3Dappwiki)
 
 ### F-Droid / LzzLzzyOnDroid
 
@@ -103,7 +103,7 @@ brew install table-habit@beta
 Download by visiting ["Flathub"][flathub-myapp] or running:
 
 ```shell
-flatpak install flathub io.github.friesi23.mhabit
+flatpak install flathub dev.likeit.dev.habit
 ```
 
 Ensure Flatpak is properly installed and Flathub is correctly configured,
@@ -220,13 +220,13 @@ After operations above, this MSIX package should now be able to install successf
 
 [github-releases]: https://github.com/FriesI23/mhabit/releases
 [fdroid-app]: https://f-droid.org/F-Droid.apk
-[fdroid-myapp]: https://f-droid.org/packages/io.github.friesi23.mhabit
-[lzzyondroid-myapp]: https://apt.izzysoft.de/fdroid/index/apk/io.github.friesi23.mhabit
+[fdroid-myapp]: https://f-droid.org/packages/dev.likeit.dev.habit
+[lzzyondroid-myapp]: https://apt.izzysoft.de/fdroid/index/apk/dev.likeit.dev.habit
 [altstore]: https://altstore.io/
 [sidestore]: https://sidestore.io/
 [altstore-source]: https://play4fun.friesi23.cn/altstore-repo/pages/altstore.html
 [sidestore-source]: https://play4fun.friesi23.cn/altstore-repo/pages/sidestore.html
-[flathub-myapp]: https://flathub.org/apps/io.github.friesi23.mhabit
+[flathub-myapp]: https://flathub.org/apps/dev.likeit.dev.habit
 [msix-install-cert]: https://www.advancedinstaller.com/install-test-certificate-from-msix.html
 
 ---

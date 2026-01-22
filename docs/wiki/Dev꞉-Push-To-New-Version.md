@@ -79,8 +79,8 @@ Or add the following XML block manually:
 </release>
 ```
 
-- **Flatpak**: `configs/flatpak_builder/io.github.friesi23.mhabit.metainfo.xml`
-- **Flathub**: `flatpak/io.github.friesi23.mhabit.metainfo.xml`
+- **Flatpak**: `configs/flatpak_builder/dev.likeit.dev.habit.metainfo.xml`
+- **Flathub**: `flatpak/dev.likeit.dev.habit.metainfo.xml`
   > - [x] stable
   > - [ ] beta
 
@@ -88,7 +88,7 @@ Make sure new metainfo can pass Flathub's requirements checks:
 
 ```shell
 flatpak run --command=flatpak-builder-lint org.flatpak.Builder appstream \
-  io.github.friesi23.mhabit.metainfo.xml
+  dev.likeit.dev.habit.metainfo.xml
 ```
 
 ## 6. Commit and Add Release Tag
@@ -106,7 +106,7 @@ Version tags that can trigger automatic CI builds support the following formats:
 For more info, see: [App Release][ghci-app-release].
 
 > - F-Droid periodically scans for specific tag format and its release to perform reproducible builds.
->   For more information, see: [metadata/io.github.friesi23.mhabit.yml][fdroid-meta]
+>   For more information, see: [metadata/dev.likeit.dev.habit.yml][fdroid-meta]
 >
 >   ```yaml
 >   AutoUpdateMode: Version
@@ -154,7 +154,7 @@ Finally, verify that all artifacts exists, then click `Publish Release` button.
 > - [x] stable
 > - [ ] beta
 
-Flathub manifest is hosted at [flathub/io.github.friesi23.mhabit][flathub-repo].
+Flathub manifest is hosted at [flathub/dev.likeit.dev.habit][flathub-repo].
 
 This repo doesn't allow direct commits, so make sure to create new-branch and submit updates via PR.
 More info see: [Flathub - Maintenance][flathub-wiki-mt].
@@ -179,9 +179,9 @@ More info see: [Flathub - Maintenance][flathub-wiki-mt].
 
    ```shell
    flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest \
-     io.github.friesi23.mhabit.yml
+     dev.likeit.dev.habit.yml
    flatpak run --command=flathub-build org.flatpak.Builder \
-     io.github.friesi23.mhabit.yml
+     dev.likeit.dev.habit.yml
    flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo repo
    ```
 
@@ -206,9 +206,9 @@ More info see: [Flathub - Maintenance][flathub-wiki-mt].
 
 [github-release]: https://github.com/FriesI23/mhabit/releases/latest
 [ghci-app-release]: https://github.com/FriesI23/mhabit/blob/main/.github/workflows/app-release.yml
-[fdroid-meta]: https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/io.github.friesi23.mhabit.yml
+[fdroid-meta]: https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/dev.likeit.dev.habit.yml
 [action-app-release]: https://github.com/FriesI23/mhabit/actions/workflows/app-release.yml
-[flathub-repo]: https://github.com/flathub/io.github.friesi23.mhabit
+[flathub-repo]: https://github.com/flathub/dev.likeit.dev.habit
 [flathub-wiki-mt]: https://docs.flathub.org/docs/for-app-authors/maintenance
 [homebrew-autoci]: https://github.com/FriesI23/homebrew-brew-repo/blob/master/.github/workflows/update-table-habit.yml
 [altstore-autoci]: https://github.com/FriesI23/altstore-repo/blob/master/.github/workflows/update.yml

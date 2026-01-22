@@ -5,6 +5,6 @@
 <!-- refs -->
 
 [github-myapp]: https://github.com/FriesI23/mhabit
-[fdroid-myapp]: https://f-droid.org/packages/io.github.friesi23.mhabit
-[lzzyondroid-myapp]: https://apt.izzysoft.de/fdroid/index/apk/io.github.friesi23.mhabit
-[flathub-myapp]: https://flathub.org/apps/io.github.friesi23.mhabit
+[fdroid-myapp]: https://f-droid.org/packages/dev.likeit.dev.habit
+[lzzyondroid-myapp]: https://apt.izzysoft.de/fdroid/index/apk/dev.likeit.dev.habit
+[flathub-myapp]: https://flathub.org/apps/dev.likeit.dev.habit

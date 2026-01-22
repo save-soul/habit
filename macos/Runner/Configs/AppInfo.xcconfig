@@ -8,7 +8,7 @@
 PRODUCT_NAME = mhabit
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = io.github.friesi23.mhabit
+PRODUCT_BUNDLE_IDENTIFIER = dev.likeit.dev.habit
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2024 io.github.friesi23. All rights reserved.

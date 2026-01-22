@@ -2,7 +2,7 @@
 Name=Table Habit
 Comment=Micro habit tracker for personal growth
 Exec=mhabit
-Icon=io.github.friesi23.mhabit
+Icon=dev.likeit.dev.habit
 Terminal=false
 Type=Application
 Categories=Utility

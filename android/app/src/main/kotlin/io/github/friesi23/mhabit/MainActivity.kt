@@ -1,4 +1,4 @@
-package io.github.friesi23.mhabit
+package dev.likeit.dev.habit
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/flatpak/flatpak-builder/main/data/flatpak-manifest.schema.json
 
 ---
-app-id: io.github.friesi23.mhabit
+app-id: dev.likeit.dev.habit
 runtime: org.freedesktop.Sdk
 # Make sure to keep this version in sync with corresponding release CI
 # e.g. .github/workflows/app-release.yaml#jobs.build-linux-flatpak
@@ -61,9 +61,9 @@ modules:
             BUNDLE_PATH: build/linux/arm64/release/bundle
     build-commands:
       - install -D $BUNDLE_PATH/mhabit /app/bin/mhabit
-      - install -Dm644 assets/logo/macos.svg /app/share/icons/hicolor/scalable/apps/io.github.friesi23.mhabit.svg
-      - install -Dm644 configs/flatpak_builder/io.github.friesi23.mhabit.metainfo.xml -t /app/share/metainfo
-      - install -Dm644 configs/flatpak_builder/io.github.friesi23.mhabit.desktop -t /app/share/applications
+      - install -Dm644 assets/logo/macos.svg /app/share/icons/hicolor/scalable/apps/dev.likeit.dev.habit.svg
+      - install -Dm644 configs/flatpak_builder/dev.likeit.dev.habit.metainfo.xml -t /app/share/metainfo
+      - install -Dm644 configs/flatpak_builder/dev.likeit.dev.habit.desktop -t /app/share/applications
       - cp -r $BUNDLE_PATH/lib /app/bin/lib
       - cp -r $BUNDLE_PATH/data /app/bin/data
     sources:

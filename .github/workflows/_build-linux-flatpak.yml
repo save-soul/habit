@@ -108,7 +108,7 @@ jobs:
         uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
           bundle: ${{ env.FLATPAK_BUNDLE }}
-          manifest-path: configs/flatpak_builder/io.github.friesi23.mhabit.yml
+          manifest-path: configs/flatpak_builder/dev.likeit.dev.habit.yml
           arch: ${{ env.FLATPAK_ARCH }}
           branch: main
           upload-artifact: false

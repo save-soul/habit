@@ -49,8 +49,8 @@ read_cmdopts "$@"
 check_command xmlstarlet
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
-META_PATH="$HERE/../configs/flatpak_builder/io.github.friesi23.mhabit.metainfo.xml"
-RELEASE_META_PATH="$HERE/../flatpak/io.github.friesi23.mhabit.metainfo.xml"
+META_PATH="$HERE/../configs/flatpak_builder/dev.likeit.dev.habit.metainfo.xml"
+RELEASE_META_PATH="$HERE/../flatpak/dev.likeit.dev.habit.metainfo.xml"
 
 TIMESTAMP=$(date +"%Y-%m-%d")
 

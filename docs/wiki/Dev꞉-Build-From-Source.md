@@ -16,7 +16,7 @@ Following Android flavors are allowed:
 - `f_dev`
 
   - \# For development
-  - appId: `io.github.friesi23.mhabit.dev`
+  - appId: `dev.likeit.dev.habit.dev`
   - command:
 
     ```shell
@@ -28,7 +28,7 @@ Following Android flavors are allowed:
 
   - **default**
   - \# For Publish
-  - appId: `io.github.friesi23.mhabit`
+  - appId: `dev.likeit.dev.habit`
   - command:
 
     ```shell
@@ -47,7 +47,7 @@ iOS requires a scheme. Supported schemes are as follows:
 - `f_dev`
 
   - \# For development
-  - appId: `io.github.friesi23.mhabit.dev`
+  - appId: `dev.likeit.dev.habit.dev`
   - command:
 
     ```shell
@@ -58,7 +58,7 @@ iOS requires a scheme. Supported schemes are as follows:
 - `f_generic`
 
   - \# For Publish
-  - appId: `io.github.friesi23.mhabit`
+  - appId: `dev.likeit.dev.habit`
   - command:
 
     ```shell
@@ -69,7 +69,7 @@ iOS requires a scheme. Supported schemes are as follows:
 - `f_store`
 
   - \# For Publish to Apple Store
-  - appId: `io.github.friesi23.mhabit.store`
+  - appId: `dev.likeit.dev.habit.store`
   - command:
 
     ```shell

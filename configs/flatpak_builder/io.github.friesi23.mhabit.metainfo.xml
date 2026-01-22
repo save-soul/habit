@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component type="desktop">
-  <id>io.github.friesi23.mhabit</id>
+  <id>dev.likeit.dev.habit</id>
   <name>Table Habit</name>
   <summary>Micro habit tracker for personal growth</summary>
   <metadata_license>MIT</metadata_license>
@@ -8,7 +8,7 @@
   <developer id="io.github.friesi23">
     <name>Fries_I23</name>
   </developer>
-  <launchable type="desktop-id">io.github.friesi23.mhabit.desktop</launchable>
+  <launchable type="desktop-id">dev.likeit.dev.habit.desktop</launchable>
   <provides>
     <binary>mhabit</binary>
   </provides>

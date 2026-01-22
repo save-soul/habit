@@ -40,5 +40,5 @@ cd "$HERE/../build/linux/flatpak_builder"
 flatpak-builder --force-clean build-dir \
     --repo=repo-dir \
     --default-branch=main \
-    "$HERE/../configs/flatpak_builder/io.github.friesi23.mhabit.yml"
-flatpak build-bundle repo-dir mhabit.flatpak io.github.friesi23.mhabit main
+    "$HERE/../configs/flatpak_builder/dev.likeit.dev.habit.yml"
+flatpak build-bundle repo-dir mhabit.flatpak dev.likeit.dev.habit main
